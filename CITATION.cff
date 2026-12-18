@@ -2,7 +2,7 @@ cff-version: 1.2.0
 title: "雷劈数在非整数基底 2^(1/m) 下的无穷族与超越数障碍"
 message: "非正式预印本；请引用本仓库。"
 type: software
-version: "0.1.1"
+version: "0.1.2"
 date-released: "2026-12-18"
 authors:
   - family-names: JIAJOLOVE

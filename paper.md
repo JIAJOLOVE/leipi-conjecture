@@ -9,6 +9,10 @@
 > 没有证明任意非整数 β 的普遍扩展，也没有 Lean 形式化证明。
 > 详情见 [`ABOUT_THIS_NOTE.md`](ABOUT_THIS_NOTE.md)。
 
+**Lean 形式化状态**：正例的算术核心已在
+[`formalization/Leipi.lean`](formalization/Leipi.lean) 中用 Lean 4.15 内核验证
+（无 `sorry`）；实数 β 的根存在性、β 展开语义和超越数反例尚未形式化。
+
 ## 摘要
 
 经典的雷劈数（Kaprekar number）依赖整数进制的整数次幂位权。本文把它推广到实数

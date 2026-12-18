@@ -46,6 +46,11 @@ OpenAlex、Semantic Scholar、Crossref、arXiv（部分网络受限），没有�
 python verification.py
 ```
 
+Lean 形式化（正例的算术核心，Lean 4.15 核心库，无 Mathlib、无 `sorry`）：
+[`formalization/Leipi.lean`](formalization/Leipi.lean)、
+[`formalization/README.md`](formalization/README.md)。
+实数 β 语义与超越数反例尚未形式化。
+
 ## 引用
 
 见 [`CITATION.cff`](CITATION.cff)。
