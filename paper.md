@@ -9,9 +9,10 @@
 > 没有证明任意非整数 β 的普遍扩展，也没有 Lean 形式化证明。
 > 详情见 [`ABOUT_THIS_NOTE.md`](ABOUT_THIS_NOTE.md)。
 
-**Lean 形式化状态**：正例的算术核心已在
-[`formalization/Leipi.lean`](formalization/Leipi.lean) 中用 Lean 4.15 内核验证
-（无 `sorry`）；实数 β 的根存在性、β 展开语义和超越数反例尚未形式化。
+**Lean 形式化状态**：完整版在 Mathlib v4.15.0 上通过
+[`formalization/Full.lean`](formalization/Full.lean) 编译（无 `sorry`）：
+一般 `IsBetaKaprekar` 定义、正例无穷族、超越数障碍已形式化。
+另保留无 Mathlib 的算术核心证明 [`formalization/Leipi.lean`](formalization/Leipi.lean)。
 
 ## 摘要
 

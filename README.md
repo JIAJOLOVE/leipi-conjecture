@@ -46,10 +46,14 @@ OpenAlex、Semantic Scholar、Crossref、arXiv（部分网络受限），没有�
 python verification.py
 ```
 
-Lean 形式化（正例的算术核心，Lean 4.15 核心库，无 Mathlib、无 `sorry`）：
-[`formalization/Leipi.lean`](formalization/Leipi.lean)、
-[`formalization/README.md`](formalization/README.md)。
-实数 β 语义与超越数反例尚未形式化。
+Lean 形式化：
+
+- **完整版（Mathlib v4.15.0，无 `sorry`）**：
+  [`formalization/Full.lean`](formalization/Full.lean)；
+  包含一般 β-Kaprekar 定义、正例无穷族与超越数障碍。
+- 轻量算术核心版（Lean 4.15 核心库）：
+  [`formalization/Leipi.lean`](formalization/Leipi.lean)。
+- 说明：[`formalization/README.md`](formalization/README.md)。
 
 ## 引用
 

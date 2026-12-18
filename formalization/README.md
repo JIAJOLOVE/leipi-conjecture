@@ -1,40 +1,42 @@
 # Lean 4 formalization
 
-File: [`Leipi.lean`](Leipi.lean)  
-Version: Lean 4.15.0 core, no Mathlib, no `sorry`.
+Lean 4.15.0 + Mathlib v4.15.0.
 
-Compile:
+## Files
+
+- [`Full.lean`](Full.lean) — **full Mathlib formalization**
+  - general `IsBetaKaprekar` definition with finite digit sets and split sums
+  - `Leipi.betaKaprekar_family`: for every `2 ≤ r`, `2 ≤ n`,
+    `N = 2^n - 1` is a β-Kaprekar number for `β = 2^(1/r)`
+  - `Leipi.no_betaKaprekar_of_transcendental`: if `Transcendental ℚ β`,
+    then no `N ≥ 2` is β-Kaprekar
+  - compiled with no `sorry`
+- [`Leipi.lean`](Leipi.lean) — Mathlib-free arithmetic-core formalization
+  (`square_decomp`, `kaprekar_identity`, `kaprekar_split`, digit-sum lemmas)
+
+## Compile
+
+With Mathlib v4.15.0 dependencies installed (we used a local Mathlib checkout
+and `lake exe cache get`):
 
 ```text
-lean formalization\Leipi.lean
+lake env lean formalization/Full.lean
 ```
 
-Proven in Lean:
-
-- `Leipi.sumPow2_eq` — \(\sum_{i=0}^{n-1}2^i = 2^n-1\)
-- `Leipi.high_digit_sum` — \(\sum_{i=1}^{n-1}2^i = 2^n-2\)
-- `Leipi.square_decomp` — \((p-1)^2=(p-2)p+1\) for \(p\ge2\)
-- `Leipi.kaprekar_identity` — \((2^n-1)^2=(2^n-2)2^n+1\)
-- `Leipi.kaprekar_split` — \(A+B=N\) and \(N^2=A\cdot2^n+B\)
-
-`#print axioms` output:
+`#print axioms` output for the two main theorems:
 
 ```text
-'Leipi.kaprekar_identity' depends on axioms: [propext, Quot.sound]
-'Leipi.kaprekar_split' depends on axioms: [propext, Quot.sound]
-'Leipi.high_digit_sum' depends on axioms: [propext, Quot.sound]
+'Leipi.betaKaprekar_family' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Leipi.no_betaKaprekar_of_transcendental' depends on axioms: [propext, Classical.choice, Quot.sound]
 ```
 
 No `sorryAx`.
 
 ## Scope
 
-This formalizes the **arithmetic core** of Theorem 1. It does not formalize:
+`Full.lean` formalizes both main theorems from the preprint with the
+nonnegative-exponent finite β-expansion definition. The paper's remark about
+negative exponents is not separately formalized (one can clear them by a power
+of β); all quantitative claims in the formal definition are covered.
 
-- existence of the real root \(\beta=2^{1/m}\) and a `Real`/`β`-expansion API;
-- the full digit-sequence semantics in a proof assistant;
-- the transcendental obstruction (Theorem 2), which needs a real/algebraic
-  number library such as Mathlib.
-
-The Lean code is an honest partial formalization, not a claim that the whole
-paper is formally verified.
+`Leipi.lean` remains as a lightweight pure-core proof requiring no Mathlib.
