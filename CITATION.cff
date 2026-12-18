@@ -2,15 +2,19 @@ cff-version: 1.2.0
 title: "雷劈数在非整数基底 2^(1/m) 下的无穷族与超越数障碍"
 message: "非正式预印本；请引用本仓库。"
 type: software
-version: "0.1.0"
+version: "0.1.1"
 date-released: "2026-12-18"
 authors:
   - family-names: JIAJOLOVE
+  - family-names: DeepSeek AI
+    given-names: ""
+    affiliation: "AI-generated mathematical note"
 repository-code: "https://github.com/JIAJOLOVE/leipi-conjecture"
 url: "https://github.com/JIAJOLOVE/leipi-conjecture"
 abstract: >-
   把 Kaprekar number 推广到实数 beta>1 的有限 beta 展开；证明对 beta=2^(1/m)
   有显式无穷族 N=2^n-1，并证明超越数基底不存在非平凡 beta-Kaprekar 数。
+note: "AI-generated note: text and proofs drafted by DeepSeek AI; not peer-reviewed; no Lean formalization."
 references:
   - citation-key: guan2025leipi
     type: article

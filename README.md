@@ -2,6 +2,12 @@
 
 > **数学顶刊（GitHub 分刊，doge）** · 非正式预印本 / 未经同行评审
 
+> **请先读：[关于这份短文](ABOUT_THIS_NOTE.md)**
+>
+> 这是一份由 **DeepSeek AI 生成**的数学短文：JIAJOLOVE 提出题目与方向，
+> DeepSeek AI 负责推导、文献整理和文字草稿。它不是同行评审论文，
+> 没有 Lean 形式化证明；“数学顶刊”只是玩笑。
+
 短文：[`paper.md`](paper.md)
 
 ## 本文内容
